@@ -6,11 +6,11 @@
 * Base (dnf.Base)
  * **goal_parameters.allow_uninstall** property
  * **cleanExpireCache()**
- * install(pkg_spec, **reponame**)
- * upgrade(pkg_spec, **reponame**)
- * downgrade(pkg_spec, **reponame**)
- * reinstall(pkg_spec, **reponame**)
- * obsolete(pkg_spec, **reponame**)
+ * install(pkg_spec, **reponame**) ([RhBug: 1073859](https://bugzilla.redhat.com/show_bug.cgi?id=1073859))
+ * upgrade(pkg_spec, **reponame**) ([RhBug: 1073859](https://bugzilla.redhat.com/show_bug.cgi?id=1073859))
+ * downgrade(pkg_spec, **reponame**) ([RhBug: 1073859](https://bugzilla.redhat.com/show_bug.cgi?id=1073859))
+ * reinstall(pkg_spec, **reponame**) ([RhBug: 1073859](https://bugzilla.redhat.com/show_bug.cgi?id=1073859))
+ * obsolete(pkg_spec, **reponame**) ([RhBug: 1073859](https://bugzilla.redhat.com/show_bug.cgi?id=1073859))
  * **install_local(path)**
  * **history** property
 * Misc
@@ -20,6 +20,6 @@
  * **TransactionDisplay**
 
 ### Missing API
-* UpdateInfo [RhBug : 850912](https://bugzilla.redhat.com/show_bug.cgi?id=850912)
-* Changelog [RhBug : 1066867](https://bugzilla.redhat.com/show_bug.cgi?id=1066867)
+* UpdateInfo ([RhBug: 850912](https://bugzilla.redhat.com/show_bug.cgi?id=850912))
+* Changelog ([RhBug: 1066867](https://bugzilla.redhat.com/show_bug.cgi?id=1066867))
 * PkgTags
