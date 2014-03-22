@@ -11,8 +11,8 @@
  * downgrade(pkg_spec, **reponame**) ([RhBug: 1073859](https://bugzilla.redhat.com/show_bug.cgi?id=1073859))
  * reinstall(pkg_spec, **reponame**) ([RhBug: 1073859](https://bugzilla.redhat.com/show_bug.cgi?id=1073859))
  * obsolete(pkg_spec, **reponame**) ([RhBug: 1073859](https://bugzilla.redhat.com/show_bug.cgi?id=1073859))
- * **install_local(path)**
- * **history** property
+ * **install_local(path)** ([RhBug: 1079519](https://bugzilla.redhat.com/show_bug.cgi?id=1079519))
+ * **history** property ([RhBug: 1079526](https://bugzilla.redhat.com/show_bug.cgi?id=1079526))
 * Misc
  * **dnf.conf.CliCache()**
  * **dnf.yum.parser.varReplace()**
