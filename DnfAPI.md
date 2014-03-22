@@ -14,10 +14,10 @@
  * **install_local(path)**
  * **history** property
 * Misc
- * dnf.conf.CliCache()
- * dnf.yum.parser.varReplace()
+ * **dnf.conf.CliCache()**
+ * **dnf.yum.parser.varReplace()**
 * rpm callback (dnf.yum.rpmtrans)
- * TransactionDisplay
+ * **TransactionDisplay**
 
 
 
