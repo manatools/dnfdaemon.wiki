@@ -20,6 +20,6 @@
  * **TransactionDisplay**
 
 ### Missing API
-* UpdateInfo
-* Changelog
+* UpdateInfo [RhBug : 850912](https://bugzilla.redhat.com/show_bug.cgi?id=850912)
+* Changelog [RhBug : 1066867](https://bugzilla.redhat.com/show_bug.cgi?id=1066867)
 * PkgTags
