@@ -19,7 +19,7 @@
 * rpm callback (dnf.yum.rpmtrans)
  * **TransactionDisplay**
 
-
-
-
 ### Missing API
+* UpdateInfo
+* Changelog
+* PkgTags
