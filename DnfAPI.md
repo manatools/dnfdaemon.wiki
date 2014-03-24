@@ -15,8 +15,6 @@
  * **history** property ([RhBug: 1079526](https://bugzilla.redhat.com/show_bug.cgi?id=1079526))
 * Misc
  * setup the cachedir as non-root ([RhBug: 1062180](https://bugzilla.redhat.com/show_bug.cgi?id=1062180))
-  * **dnf.conf.CliCache()**
-  * **dnf.yum.parser.varReplace()**
 * rpm callback (dnf.yum.rpmtrans)
  * **TransactionDisplay**
 
