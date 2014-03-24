@@ -1,8 +1,8 @@
 ### Non public API
 * Groups (dnf.comps.Group)
- * **mantatory_packages** property
- * **default_packages** property
- * **optional_packages** property
+ * **mantatory_packages** property ([RhBug: 1079932](https://bugzilla.redhat.com/show_bug.cgi?id=1079932))
+ * **default_packages** property ([RhBug: 1079932](https://bugzilla.redhat.com/show_bug.cgi?id=1079932))
+ * **optional_packages** property ([RhBug: 1079932](https://bugzilla.redhat.com/show_bug.cgi?id=1079932))
 * Base (dnf.Base)
  * **goal_parameters.allow_uninstall** property
  * **cleanExpireCache()**
