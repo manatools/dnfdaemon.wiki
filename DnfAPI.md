@@ -16,7 +16,7 @@
 * Misc
  * setup the cachedir as non-root ([RhBug: 1062180](https://bugzilla.redhat.com/show_bug.cgi?id=1062180))
 * rpm callback (dnf.yum.rpmtrans)
- * **TransactionDisplay**
+ * **TransactionDisplay** ([RhBug: 1080351](https://bugzilla.redhat.com/show_bug.cgi?id=1080351))
 
 ### Missing API
 * UpdateInfo ([RhBug: 850912](https://bugzilla.redhat.com/show_bug.cgi?id=850912))
